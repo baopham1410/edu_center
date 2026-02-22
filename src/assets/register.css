@@ -1,0 +1,108 @@
+/* --- Background & Colors --- */
+.bg-edu-gradient {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #4facfe 75%, #00f2fe 100%);
+}
+
+.shadow-neon {
+    box-shadow: 0 0 20px rgba(99, 102, 241, 0.4), 0 0 40px rgba(217, 70, 239, 0.2);
+}
+
+.shadow-input-focus {
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.15);
+}
+
+.glass-panel {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+/* --- Animations --- */
+@keyframes bgPan {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+.animate-bg-pan {
+    animation: bgPan 15s ease infinite;
+    background-size: 400% 400%;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+.animate-float {
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateX(10px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+.animate-fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+}
+
+/* --- Step Indicator Styles --- */
+.step-dot {
+    transition: all 0.3s ease;
+}
+.step-dot.active {
+    background-color: #6366f1; 
+    color: white;
+    border-color: #6366f1;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.2);
+}
+.step-dot.completed {
+    background-color: #10b981;
+    color: white;
+    border-color: #10b981;
+}
+
+/* --- Form Elements --- */
+/* Select Tag*/
+.select-tag {
+    transition: all 0.2s ease;
+    position: relative;
+    cursor: pointer;
+}
+.select-tag .check-icon {
+    display: none;
+}
+.select-tag.selected {
+    background-color: #e0e7ff; 
+    border-color: #6366f1;
+    color: #4338ca; 
+    font-weight: 700;
+}
+.select-tag.selected .check-icon {
+    display: inline-block;
+    color: #6366f1;
+}
+
+/* Pricing Card */
+.pricing-card {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.pricing-card.selected {
+    border-color: #6366f1;
+    background-color: #f5f3ff; 
+    box-shadow: 0 10px 30px -10px rgba(99, 102, 241, 0.3);
+    transform: translateY(-5px);
+}
+
+/* Payment Option */
+.payment-option {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.payment-option.selected {
+    border-color: #6366f1;
+    background-color: rgba(99, 102, 241, 0.05); /* primary-50 equivalent */
+}
+
+/* Step Content Transitions */
+.step-content {
+    animation: fadeIn 0.4s ease-out;
+}
